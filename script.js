@@ -17,7 +17,7 @@ function burst(x,y,ch='✦'){for(let k=0;k<9;k++){const s=document.createElement
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 $$('.rv').forEach(r=>io.observe(r));
 // pohon
-const WS=["Semoga rezekimu sebanyak salju ❄","Semoga selalu dikelilingi orang baik","Semoga 2027 isinya hal yang kamu tunggu","Semoga hatimu hangat, apa pun cuacanya","Semoga tawamu makin sering","Makasih ya, udah jadi temanku"];
+const WS=["Semoga rezekimu sebanyak salju ❄","Semoga selalu dikelilingi orang baik","Semoga 2027 isinya hal yang kamu tunggu, dan tentunya sama akuu","Semoga hatimu hangat, apa pun cuacanya","Semoga tawamu makin sering","makasihh yaa udah sama akuu"];
 const CL=['#f2b6c0','#c8283a','#f2c14e','#f6ead7','#7fb98f'];let wi=0;
 $$('.or').forEach(o=>o.onclick=e=>{o.classList.remove('sw');void o.getBoundingClientRect();o.classList.add('sw');o.setAttribute('fill',CL[Math.floor(Math.random()*CL.length)]);$('#wish').textContent=WS[wi++%WS.length];burst(e.clientX,e.clientY)});
 // manusia salju
